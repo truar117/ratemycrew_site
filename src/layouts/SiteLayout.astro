@@ -32,6 +32,7 @@ const base = import.meta.env.BASE_URL;
         <nav class="main-nav" aria-label="Hauptnavigation">
           <a href={`${base}#so-gehts`}>Die App</a>
           <a href={`${base}support/`} aria-current={currentPath.endsWith("/support/") ? "page" : undefined}>Support</a>
+          <a href={`${base}privacy/`} aria-current={currentPath.endsWith("/privacy/") ? "page" : undefined}>Datenschutz</a>
         </nav>
       </div>
     </header>
@@ -49,6 +50,8 @@ const base = import.meta.env.BASE_URL;
         </div>
         <div class="footer-links">
           <a href={`${base}support/`}>Support</a>
+          <a href={`${base}privacy/`}>Datenschutz</a>
+          <a href={`${base}imprint/`}>Impressum</a>
         </div>
       </div>
       <div class="site-shell footer-bottom">

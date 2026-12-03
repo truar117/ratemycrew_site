@@ -10,8 +10,9 @@ npm ci
 npm run dev
 ```
 
-Die Website enthält die Landingpage unter `/` und die Supportseite unter
-`/support/`.
+Die Website enthält die Landingpage unter `/`, die Supportseite unter
+`/support/`, die Datenschutzerklärung unter `/privacy/` und das Impressum unter
+`/imprint/`.
 
 ## Build und Veröffentlichung
 
@@ -25,3 +26,9 @@ Ein Push auf `main` startet den Workflow unter
 **Settings → Pages** muss als Build-Quelle **GitHub Actions** ausgewählt sein.
 Der Workflow baut mit dem GitHub-Pages-Projektpfad `/ratemycrew_site/` und
 veröffentlicht den Inhalt aus `dist/`.
+
+Die URLs für App Store Connect sind:
+
+- Marketing: `https://truar117.github.io/ratemycrew_site/`
+- Support: `https://truar117.github.io/ratemycrew_site/support/`
+- Datenschutz: `https://truar117.github.io/ratemycrew_site/privacy/`

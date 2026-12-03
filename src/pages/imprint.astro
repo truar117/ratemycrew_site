@@ -1,0 +1,32 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+
+const supportEmail = "trutechsoft@gmail.com";
+---
+
+<SiteLayout
+  title="Impressum"
+  description="Anbieterangaben und Kontakt für RateMyCrew."
+>
+  <main class="page-shell">
+    <header class="page-heading">
+      <p class="eyebrow">Anbieterangaben</p>
+      <h1>Impressum</h1>
+    </header>
+
+    <section class="content-section">
+      <h2>Angaben gemäß § 5 DDG</h2>
+      <p>
+        Andreas Truar<br />
+        Eleonorenstrasse 10<br />
+        66119 Saarbrücken<br />
+        Deutschland
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>Kontakt</h2>
+      <p>E-Mail: <a href={`mailto:${supportEmail}`}>{supportEmail}</a></p>
+    </section>
+  </main>
+</SiteLayout>

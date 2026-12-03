@@ -1,0 +1,131 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+
+const supportEmail = "trutechsoft@gmail.com";
+---
+
+<SiteLayout
+  title="Datenschutzerklärung"
+  description="Datenschutzhinweise zur RateMyCrew-Website und zur RateMyCrew-App."
+>
+  <main class="page-shell">
+    <header class="page-heading">
+      <p class="eyebrow">Klar und transparent</p>
+      <h1>Datenschutzerklärung</h1>
+      <p>Stand: 3. Dezember 2026</p>
+    </header>
+
+    <section class="content-section">
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Andreas Truar<br />
+        Eleonorenstrasse 10<br />
+        66119 Saarbrücken<br />
+        Deutschland
+      </p>
+      <p>
+        E-Mail: <a href={`mailto:${supportEmail}`}>{supportEmail}</a>
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>2. Besuch dieser Website</h2>
+      <p>
+        Diese Website wird als statische Website über GitHub Pages bereitgestellt.
+        Beim Aufruf verarbeitet GitHub als Hosting-Anbieter technische
+        Verbindungsdaten, die für die Auslieferung, Stabilität und Sicherheit des
+        Dienstes erforderlich sein können, etwa IP-Adresse, Browserinformationen,
+        angeforderte Seite sowie Datum und Uhrzeit des Zugriffs. Auf Art und
+        Speicherdauer der vom Hosting-Anbieter verarbeiteten Daten haben wir
+        keinen unmittelbaren Einfluss.
+      </p>
+      <p>
+        Der Website-Code verwendet keine eigenen Analyse- oder Werbe-Skripte,
+        Tracking-Pixel, Kontaktformulare oder extern eingebundene Schriftarten.
+        Weitere Informationen zur Datenverarbeitung durch GitHub findest du in
+        der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.
+      </p>
+      <p>
+        Wenn du uns per E-Mail kontaktierst, verarbeiten wir die von dir
+        übermittelten Angaben, um deine Anfrage zu beantworten. Dabei verarbeiten
+        auch die beteiligten E-Mail-Dienste die Nachricht.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>3. Datenverarbeitung in der App</h2>
+      <p>
+        RateMyCrew speichert dein Profil (Profil-ID, Name und Alter) sowie deine
+        Antworten lokal auf deinem Gerät. Die App bietet derzeit keine
+        Benutzerkonten und keine Cloud-Synchronisierung.
+      </p>
+      <p>
+        Dein persönlicher QR-Code enthält deine Profil-ID, deinen Namen, dein
+        Alter und eine Momentaufnahme deiner Antworten über dich selbst. Wer
+        diesen Code scannt oder den Text erhält, kann diese Angaben auslesen.
+        Beim Scannen werden das Profil und die im Code enthaltenen Antworten
+        lokal auf dem Gerät der scannenden Person gespeichert. Teile den Code
+        deshalb nur mit Personen, denen du vertraust.
+      </p>
+      <p>
+        Die Kamera wird zum Scannen von RateMyCrew-QR-Codes verwendet. Ein Code
+        kann alternativ als Text in die Scan-Ansicht eingefügt werden.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>4. Werbung und Google Mobile Ads</h2>
+      <p>
+        Die App zeigt Bannerwerbung mit Google Mobile Ads (AdMob). Beim Laden
+        oder Anzeigen von Werbung kann das Google-SDK – abhängig von Plattform,
+        SDK-Version, Region, Einwilligungen und Einstellungen – unter anderem
+        folgende Informationen verarbeiten:
+      </p>
+      <ul>
+        <li>Gerätekennungen, zum Beispiel eine Werbe-ID oder appbezogene Kennungen</li>
+        <li>Werbedaten, etwa welche Anzeigen angezeigt oder angesehen wurden</li>
+        <li>Interaktionen mit der App und mit Anzeigen</li>
+        <li>Diagnose- und Leistungsdaten, einschließlich Absturz- und Nutzungsinformationen</li>
+        <li>
+          gegebenenfalls grobe Standortdaten, zum Beispiel aus der IP-Adresse
+          oder – sofern erlaubt – aus Standortdiensten
+        </li>
+      </ul>
+      <p>
+        Google beschreibt die SDK-Datenverarbeitung in seiner
+        <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Datenschutzerklärung für das Google Mobile Ads SDK</a>
+        und in der
+        <a href="https://policies.google.com/privacy">allgemeinen Datenschutzerklärung von Google</a>.
+        Die Angaben in App Store Connect müssen zur tatsächlich verwendeten
+        SDK-Version und deren Konfiguration passen.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>5. Speicherdauer und Löschung</h2>
+      <p>
+        Profildaten und Antworten bleiben im lokalen App-Speicher, bis die
+        App-Daten über die Geräteeinstellungen entfernt werden. Die Funktion
+        „Zurücksetzen“ in der App löscht die Antworten, die du auf diesem Gerät
+        gegeben hast, aber nicht dein eigenes Profil oder importierte Profile.
+        Eine Funktion zum vollständigen Löschen aller Profildaten direkt in der
+        App gibt es derzeit nicht.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>6. Deine Rechte und Kontakt</h2>
+      <p>
+        Nach Maßgabe des anwendbaren Datenschutzrechts kannst du insbesondere
+        Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung
+        verlangen, der Verarbeitung widersprechen und – soweit anwendbar – eine
+        Datenübertragbarkeit geltend machen. Du kannst dich außerdem bei einer
+        Datenschutzaufsichtsbehörde beschweren.
+      </p>
+      <p>
+        Für Fragen zum Datenschutz erreichst du Andreas Truar unter
+        <a href={`mailto:${supportEmail}`}>{supportEmail}</a>.
+      </p>
+    </section>
+  </main>
+</SiteLayout>
