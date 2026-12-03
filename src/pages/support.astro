@@ -1,0 +1,69 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+
+const supportEmail = "trutechsoft@gmail.com";
+---
+
+<SiteLayout
+  title="Support"
+  description="Hilfe zu RateMyCrew: QR-Code, Profil, Antworten und Kontakt zum Support."
+>
+  <main class="page-shell">
+    <header class="page-heading">
+      <p class="eyebrow">Wir sind für dich da</p>
+      <h1>Support</h1>
+      <p>Frage offen geblieben? Hier findest du schnelle Antworten rund um RateMyCrew.</p>
+    </header>
+
+    <div class="contact-card">
+      <p>Du brauchst noch Hilfe? Schreib uns eine E-Mail.</p>
+      <a href={`mailto:${supportEmail}?subject=RateMyCrew%20Support`}>{supportEmail}</a>
+    </div>
+
+    <section class="faq-list" aria-label="Häufige Fragen">
+      <details>
+        <summary>Wie teile ich mein Profil mit meiner Crew?</summary>
+        <p>
+          Öffne in der App deinen QR-Code und zeige ihn der Person, mit der du
+          spielen möchtest. Der Code enthält deine Profil-ID, deinen Namen, dein
+          Alter und deine eigenen Antworten. Teile ihn deshalb nur mit Menschen,
+          denen du vertraust.
+        </p>
+      </details>
+      <details>
+        <summary>Warum braucht RateMyCrew Kamerazugriff?</summary>
+        <p>
+          Die Kamera wird benötigt, um RateMyCrew-QR-Codes zu scannen. Wenn du
+          keinen Kamerazugriff geben möchtest, kannst du einen Code in der
+          Scan-Ansicht auch als Text einfügen.
+        </p>
+      </details>
+      <details>
+        <summary>Wo werden mein Profil und meine Antworten gespeichert?</summary>
+        <p>
+          Profildaten und Antworten werden lokal auf deinem Gerät gespeichert.
+          Die App bietet derzeit kein Benutzerkonto und keine Cloud-Synchronisierung.
+          Beim Scannen eines QR-Codes werden die darin enthaltenen Profildaten
+          ebenfalls lokal auf deinem Gerät gespeichert.
+        </p>
+      </details>
+      <details>
+        <summary>Was wird beim Zurücksetzen gelöscht?</summary>
+        <p>
+          Das Zurücksetzen löscht die Antworten, die du auf diesem Gerät gegeben
+          hast. Dein eigenes Profil und importierte Profile bleiben dabei
+          erhalten. Ein vollständiges Löschen der Profildaten ist derzeit nicht
+          als eigene Funktion in der App verfügbar.
+        </p>
+      </details>
+      <details>
+        <summary>Enthält die App Werbung?</summary>
+        <p>
+          Ja. RateMyCrew zeigt Bannerwerbung über Google Mobile Ads (AdMob).
+          Weitere Informationen zur Verarbeitung durch Google findest du in der
+          <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.
+        </p>
+      </details>
+    </section>
+  </main>
+</SiteLayout>

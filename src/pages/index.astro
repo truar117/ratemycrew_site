@@ -1,0 +1,172 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+
+const base = import.meta.env.BASE_URL;
+
+const categories = [
+  "Aussehen",
+  "Charakter",
+  "Sport",
+  "Freunde",
+  "Schule & Job",
+  "Gaming & Technik",
+  "Musik & Freizeit",
+  "Essen & Alltag",
+];
+
+const features = [
+  {
+    number: "01",
+    title: "Dein Profil, deine Antworten",
+    text: "Lege ein Profil an und beantworte nur die Fragen, auf die du Lust hast. Jede Frage bietet vier Antwortmöglichkeiten.",
+    icon: "✦",
+  },
+  {
+    number: "02",
+    title: "Teilen per QR-Code",
+    text: "Teile dein Profil mit deiner Crew. Der QR-Code enthält deine Profil-ID, deinen Namen, dein Alter und deine eigenen Antworten.",
+    icon: "⌗",
+  },
+  {
+    number: "03",
+    title: "Crew-Match entdecken",
+    text: "Deine Freunde beantworten passende Fragen. Danach seht ihr, wo ihr gleich tickt – und wo es Gesprächsstoff gibt.",
+    icon: "↗",
+  },
+];
+
+const previews = [
+  {
+    src: `${base}images/profile-screen.jpg`,
+    alt: "RateMyCrew-Profil mit Name, Alter und farbigen Fragekategorien",
+    label: "Erst dein Profil",
+  },
+  {
+    src: `${base}images/question-screen.jpg`,
+    alt: "Lustige RateMyCrew-Frage mit vier Antwortmöglichkeiten",
+    label: "Dann vier Antworten",
+  },
+  {
+    src: `${base}images/match-screen.jpg`,
+    alt: "Match-Ergebnis mit Gesamtwertung und Kategorievergleich",
+    label: "Zum Schluss: euer Match",
+  },
+];
+---
+
+<SiteLayout
+  title="Das Freundschafts-Quiz für deine Crew"
+  description="Lustige Fragen, vier Antworten und ein QR-Code: Entdecke RateMyCrew und finde heraus, wie gut ihr euch kennt."
+>
+  <main>
+    <section class="hero site-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Das Freundschafts-Quiz</p>
+        <h1>Wie gut kennt ihr <span>eure Crew?</span></h1>
+        <p class="hero-lead">
+          Lustige Fragen, vier Antworten und ein QR-Code – RateMyCrew macht
+          aus eurer Runde ein Spiel, das euch ins Gespräch bringt.
+        </p>
+        <div class="button-row">
+          <a class="button button-primary" href={`${base}#so-gehts`}>So funktioniert's <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href={`${base}support/`}>Hilfe & Support</a>
+        </div>
+        <ul class="hero-stats" aria-label="RateMyCrew auf einen Blick">
+          <li><strong>48</strong><span>Fragen</span></li>
+          <li><strong>8</strong><span>Kategorien</span></li>
+          <li><strong>4</strong><span>Antworten pro Frage</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-label="Ein Blick auf RateMyCrew">
+        <div class="hero-glow"></div>
+        <div class="hero-phone">
+          <img
+            src={`${base}images/match-screen.jpg`}
+            alt="RateMyCrew zeigt ein Match-Ergebnis mit einer Übersicht der Kategorien"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="floating-note note-top"><span aria-hidden="true">✦</span> Wer kennt dich am besten?</div>
+        <div class="floating-note note-bottom"><span aria-hidden="true">♥</span> Spielt zusammen. Lacht zusammen.</div>
+      </div>
+    </section>
+
+    <section class="category-band">
+      <div class="site-shell category-band-inner">
+        <p class="eyebrow">Acht Ecken eurer Persönlichkeit</p>
+        <ul class="category-list">
+          {categories.map((category) => <li>{category}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section site-shell" id="so-gehts">
+      <div class="section-heading">
+        <p class="eyebrow">Einfach losspielen</p>
+        <h2>Deine Crew. Eure Fragen.<br /><span>Euer Match.</span></h2>
+        <p>Kein kompliziertes Setup – nur ein paar gute Fragen und die Leute, die du magst.</p>
+      </div>
+      <div class="feature-grid">
+        {features.map((feature) => (
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">{feature.icon}</span>
+              <span class="feature-number">{feature.number}</span>
+            </div>
+            <h3>{feature.title}</h3>
+            <p>{feature.text}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="preview-section">
+      <div class="site-shell">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">Ein kleiner Vorgeschmack</p>
+          <h2>So sieht euer <span>Spiel aus.</span></h2>
+          <p>Von der ersten Frage bis zum Ergebnis – alles direkt in der App.</p>
+        </div>
+        <div class="preview-grid">
+          {previews.map((preview, index) => (
+            <figure class="preview-card">
+              <div class="preview-image">
+                <img src={preview.src} alt={preview.alt} loading="lazy" />
+              </div>
+              <figcaption><span>0{index + 1}</span>{preview.label}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="sharing-section site-shell">
+      <div class="sharing-card">
+        <div class="sharing-copy">
+          <p class="eyebrow">Gut zu wissen</p>
+          <h2>Du entscheidest,<br />was du teilst.</h2>
+          <p>
+            Dein Profil und deine Antworten werden auf deinem Gerät gespeichert.
+            Dein QR-Code enthält deinen Namen, dein Alter und deine Antworten
+            über dich. Teile ihn deshalb nur mit Menschen, denen du vertraust.
+          </p>
+          <a class="text-link" href={`${base}support/`}>Fragen zum Teilen? Zum Support <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="sharing-art" aria-hidden="true">
+          <img src={`${base}images/ratemycrew-icon.png`} alt="" loading="lazy" />
+          <span class="sharing-spark spark-one">✦</span>
+          <span class="sharing-spark spark-two">+</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing site-shell">
+      <div>
+        <p class="eyebrow">Bereit für die nächste Runde?</p>
+        <h2>Schick die Frage<br /><span>in eure Gruppe.</span></h2>
+      </div>
+      <a class="button button-primary" href={`${base}support/`}>Fragen? Wir helfen <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+</SiteLayout>
